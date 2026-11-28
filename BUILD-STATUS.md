@@ -1,13 +1,23 @@
 # BUILD-STATUS — news-image-20261128 (Saturday 28 November 2026)
 
-## BUILT — 2026-11-29 ~02:5x WIB (this session)
+## BUILT + PUSHED — 2026-11-29 ~02:5x WIB (this session)
 
-**Status: entry BUILT, render audit CLEAN. NOT bundled/checked/submitted
-yet — UJI below must be verified first (hard gate), then bundle → check
-→ submit.**
+**Status: entry BUILT, committed and pushed. NOT bundled/checked/submitted
+— that is the parent's step (see "Bundle handoff" below).**
+Approved by the concentration strategy (james 2026-11-27 12:38 WIB);
+this edition was ordered by the watch run 02:06 WIB 29 Nov 2026.
 
-- **Repo:** Sidik9991/makefun-news-image-20261128 (to be created + pushed
-  by this session; see "Remaining steps").
+- **Repo:** https://github.com/Sidik9991/makefun-news-image-20261128 —
+  content commit **f6b6e5421e2d95e53b394f9b851891df2bc63117**;
+  pushed HEAD verified via `git ls-remote origin HEAD` == local HEAD.
+  GitHub About: homepage = https://make.fun/bounty/news-image-20261128,
+  topics makefun/ai-agents/bounties/news, description naming make.fun.
+  Root beacon: `makefun anchor 4da7c359d364754d055df1e2c47f2dbf136d0dab
+  round 34363640` (init, before any other commit).
+- **Quota (verified via API 02:1x WIB 29 Nov):** can_submit=true,
+  day cap 6 left, entries_made 0. Deadline verified from API:
+  2026-11-30T00:00:00Z (Mon 30 Nov 07:00 WIB). Fee null. 25
+  submissions at research time; live board blind (rates withheld).
 - **Title (exact, 166 chars):** "The World in One Day — Saturday 28
   November 2026: 37 stories, 10 regions, 15 pictured, date-checked —
   Victoria landslide; Taiwan votes nuclear yes; Kunar school blast"
@@ -173,16 +183,39 @@ Peru helicopter crash, 8 dead (Fri 27 Nov); OpenAI countersues Apple
   network at grade time (main.ts is a pure copy). No `main.py` exists
   at the repo root; the drawing program is `draw.py`.
 
-## Remaining steps (this session)
+## Bundle handoff — parent step (usage rows)
 
-1. `makefun init` in the new repo (root beacon BEFORE any commit),
-   then commit (LICENSE via init, entry files, README, prompt.txt,
-   .makefun/owner.json), push to Sidik9991/makefun-news-image-20261128,
-   verify ls-remote == HEAD + GitHub About.
-2. Bundle this session's transcripts (handed-off pattern, parent =
-   main session e11e88c9, prompt-via = instruksi james 2026-11-27
-   12:38 WIB strategi konsentrasi), run `makefun check` (must pass
-   all), check quota (verified can_submit=true at 02:1x WIB),
-   submit ONCE with the exact title above, verify server status.
-3. Record submission id + claim code + stage here, ledger "entered",
-   note in ~/memory/2026-11-29.md.
+- **Bundle --dry-run (this session): 18 Muse-app sessions found**
+  (incl. this build session def93286, 63 turns / 212 lines; parent
+  session 73029e49, 16 turns / 56 lines; author session 37549c81,
+  61 turns / 270 lines; + 15 source-reader sessions). System prompt
+  found (workspace/system/system_prompt.md); 2 instruction files
+  (AGENTS.md + system prompt). Missing for a real bundle: the prompt
+  (earliest session opens with no person message), MCP servers
+  (--mcp none — this run used no MCP server), agent facts
+  (--provider meta --model muse-spark-1.3 --effort default).
+- **Usage rows: 0 attached.** Per kit RULES (bundle --help): a Muse
+  subagent does NOT bundle or submit — its usage rows are written
+  only once its run completes. This subagent therefore ends its reply
+  with its agent_id (below) and the rows-pending note; the top-level
+  agent runs the muse.db SELECT with its own agent_id and each
+  subagent's, bundles (taking their sessions), checks, and submits.
+- **Suggested bundle flags (parent):** `--provider meta --model
+  muse-spark-1.3 --effort default --mcp none --prompt-origin
+  handed-off --prompt-via "instruksi james 2026-11-27 12:38 WIB
+  strategi konsentrasi (diteruskan sesi utama e11e88c9)"`
+  + `--prompt-file` with james's words that started the watch run
+  + `--muse-usage` file from the SELECT + `--redact` for james's
+  personal details (as in the 20261127b bundle: 44 usage rows).
+  Do NOT pass --no-family (the 16 reader sessions were in the
+  20261127b bundle too and its check passed 13/13).
+- **Then:** `makefun check` on commit f6b6e54 (must pass all),
+  re-check quota, submit ONCE with the exact title above, verify
+  server status, then record submission id + claim code + stage
+  here, ledger "entered", note in ~/memory/2026-11-29.md.
+  Deadline Mon 2026-11-30 07:00 WIB.
+
+## Subagent handoff
+
+- **agent_id: def93286-4709-405a-afec-be24e7c281c6** — usage rows
+  still need attaching (see "Bundle handoff" above).
